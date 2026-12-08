@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+.env.*
+.vercel/
+Portfolio_Assets/
+Achievement_Assets/
+portfolio-review/
